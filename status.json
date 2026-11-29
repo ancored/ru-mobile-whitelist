@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T02:51:49Z",
+ "generated_at": "2026-11-29T01:28:12Z",
  "counts": {
   "ip": 30502,
-  "sni": 1665
+  "sni": 1669
  },
  "sources": [
   {
@@ -132,8 +132,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 1605,
-   "updated_at": "2026-11-25T17:33:32Z"
+   "count": 1609,
+   "updated_at": "2026-11-28T05:28:46Z"
   }
  ]
 }

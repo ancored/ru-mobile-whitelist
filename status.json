@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T01:28:12Z",
+ "generated_at": "2026-12-02T16:18:33Z",
  "counts": {
-  "ip": 30502,
-  "sni": 1669
+  "ip": 30503,
+  "sni": 1670
  },
  "sources": [
   {
@@ -72,8 +72,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 533,
-   "updated_at": "2026-11-27T12:10:12Z"
+   "count": 534,
+   "updated_at": "2026-12-01T21:20:12Z"
   },
   {
    "name": "overskye-v6",
@@ -82,8 +82,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 240,
-   "updated_at": "2026-11-27T12:10:12Z"
+   "count": 241,
+   "updated_at": "2026-12-01T21:20:12Z"
   },
   {
    "name": "d010b-no-more",
@@ -132,8 +132,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 1609,
-   "updated_at": "2026-11-28T05:28:46Z"
+   "count": 1610,
+   "updated_at": "2026-12-02T03:25:23Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T01:57:51Z",
+ "generated_at": "2026-12-09T04:56:50Z",
  "counts": {
   "ip": 30500,
   "sni": 1671
@@ -32,8 +32,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 870,
-   "updated_at": "2026-12-06T17:16:40Z"
+   "count": 868,
+   "updated_at": "2026-12-08T08:01:33Z"
   },
   {
    "name": "roscomvpn",
@@ -92,8 +92,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 50,
-   "updated_at": "2026-12-06T07:16:36Z"
+   "count": 52,
+   "updated_at": "2026-12-08T08:02:09Z"
   },
   {
    "name": "hxehex",

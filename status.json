@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T04:56:50Z",
+ "generated_at": "2026-12-10T08:57:17Z",
  "counts": {
-  "ip": 30500,
+  "ip": 30501,
   "sni": 1671
  },
  "sources": [
@@ -73,7 +73,7 @@
    "error": null,
    "rejected": 0,
    "count": 530,
-   "updated_at": "2026-12-05T19:30:12Z"
+   "updated_at": "2026-12-09T14:50:12Z"
   },
   {
    "name": "overskye-v6",
@@ -82,8 +82,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 243,
-   "updated_at": "2026-12-04T11:00:13Z"
+   "count": 242,
+   "updated_at": "2026-12-09T12:10:12Z"
   },
   {
    "name": "d010b-no-more",

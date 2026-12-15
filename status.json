@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T09:02:26Z",
+ "generated_at": "2026-12-15T15:01:40Z",
  "counts": {
-  "ip": 30501,
+  "ip": 30503,
   "sni": 1671
  },
  "sources": [
@@ -32,8 +32,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 869,
-   "updated_at": "2026-12-14T03:44:40Z"
+   "count": 871,
+   "updated_at": "2026-12-15T08:06:33Z"
   },
   {
    "name": "roscomvpn",
@@ -72,8 +72,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 531,
-   "updated_at": "2026-12-10T18:50:12Z"
+   "count": 532,
+   "updated_at": "2026-12-15T12:00:11Z"
   },
   {
    "name": "overskye-v6",
@@ -82,8 +82,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 241,
-   "updated_at": "2026-12-11T09:50:11Z"
+   "count": 242,
+   "updated_at": "2026-12-15T12:00:11Z"
   },
   {
    "name": "d010b-no-more",

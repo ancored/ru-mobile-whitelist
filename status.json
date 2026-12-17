@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T09:16:08Z",
+ "generated_at": "2026-12-17T01:29:47Z",
  "counts": {
-  "ip": 30509,
-  "sni": 1671
+  "ip": 30510,
+  "sni": 1679
  },
  "sources": [
   {
@@ -32,8 +32,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 877,
-   "updated_at": "2026-12-16T06:52:23Z"
+   "count": 876,
+   "updated_at": "2026-12-16T17:27:14Z"
   },
   {
    "name": "roscomvpn",
@@ -132,8 +132,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 1611,
-   "updated_at": "2026-12-04T15:16:52Z"
+   "count": 1619,
+   "updated_at": "2026-12-16T17:30:49Z"
   }
  ]
 }

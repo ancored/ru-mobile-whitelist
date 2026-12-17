@@ -83,6 +83,7 @@ alfa-usa.com
 alfa.me
 alfabank.com
 alfabank.ru
+alfabank.sale
 alfabank.st
 alfadirect.ru
 alfafinance.biz
@@ -1087,6 +1088,7 @@ t-investlab.ru
 t-j.ru
 t-ofp.ru
 t-pulse.ru
+t-static-wv.ru
 t-static.ru
 t-stekovka.ru
 t-tech.dev
@@ -1115,6 +1117,7 @@ taximaxim.ru
 taxitax.org
 taxsee.com
 tb-esim.ru
+tb.ru
 tbank-online.com
 tbank.ru
 tconf.ru
@@ -1140,6 +1143,7 @@ time-messenger.ru
 timerbank.ru
 timeweb.cloud
 timeweb.com
+timeweb.org
 timeweb.tech
 timewebcloud.kz
 tinkoff-edu.ru
@@ -1189,6 +1193,9 @@ tverreg.ru
 tvoyhod.online
 tvoyodbo.online
 tvzvezda.ru
+tw1.ru
+tw1.su
+twc1.net
 twcstorage.ru
 tyumen-city.ru
 tyumen.ru
@@ -1367,6 +1374,7 @@ wbtek.ru
 wbwh.ru
 wbwh.tech
 webim.ru
+webtm.ru
 webvisor.com
 webvisor.org
 weildberries.ru

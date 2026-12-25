@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T00:36:16Z",
+ "generated_at": "2026-12-25T00:29:17Z",
  "counts": {
-  "ip": 30534,
+  "ip": 30543,
   "sni": 1679
  },
  "sources": [
@@ -31,9 +31,9 @@
    "url": "https://raw.githubusercontent.com/d010b/custom_geoip/HEAD/whitelist_url.txt",
    "stale": false,
    "error": null,
-   "rejected": 0,
-   "count": 982,
-   "updated_at": "2026-12-23T10:38:33Z"
+   "rejected": 2,
+   "count": 1009,
+   "updated_at": "2026-12-24T14:06:37Z"
   },
   {
    "name": "roscomvpn",

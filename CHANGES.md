@@ -1,15 +1,15 @@
-- IP: 30546 записей (+5 / −2)
+- IP: 30604 записей (+97 / −39)
 - SNI: 1679 записей (+0 / −0)
 
 | Источник | Тип | Записей | Изменён в источнике | Состояние |
 |---|---|---|---|---|
 | [hxehex-cidr](https://raw.githubusercontent.com/hxehex/russia-mobile-internet-whitelist/HEAD/cidrwhitelist.txt) | ip | 30228 | 2026-05-09 | ок |
 | [hxehex-ip](https://raw.githubusercontent.com/hxehex/russia-mobile-internet-whitelist/HEAD/ipwhitelist.txt) | ip | 141664 | 2026-05-11 | ок |
-| [d010b](https://raw.githubusercontent.com/d010b/custom_geoip/HEAD/whitelist_url.txt) | ip | 1049 | 2026-12-25 | ок |
+| [d010b](https://raw.githubusercontent.com/d010b/custom_geoip/HEAD/whitelist_url.txt) | ip | 1074 | 2026-12-26 | ок |
 | [roscomvpn](https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/HEAD/release/text/whitelist.txt) | ip | 6710 | 2026-04-23 | ок |
 | [roscomvpn-custom](https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/HEAD/CUSTOM-WHITELIST.txt) | ip | 17911 | 2026-06-06 | ок |
 | [escapingworm](https://raw.githubusercontent.com/escapingworm/russia-whitelist/HEAD/ru-whitelist-cidr.txt) | ip | 88 | 2026-04-22 | ок |
-| [overskye-v4](https://raw.githubusercontent.com/overskye/ru-cdn-whitelist/HEAD/ipv4.txt) | ip | 535 | 2026-12-23 | ок |
+| [overskye-v4](https://raw.githubusercontent.com/overskye/ru-cdn-whitelist/HEAD/ipv4.txt) | ip | 534 | 2026-12-26 | ок |
 | [overskye-v6](https://raw.githubusercontent.com/overskye/ru-cdn-whitelist/HEAD/ipv6.txt) | ip | 243 | 2026-12-23 | ок |
 | [d010b-no-more](https://raw.githubusercontent.com/d010b/custom_geoip/HEAD/whitelist_no_more) | ip_exclude | 51 | 2026-12-22 | ок |
 | [hxehex](https://raw.githubusercontent.com/hxehex/russia-mobile-internet-whitelist/HEAD/whitelist.txt) | sni | 910 | 2026-07-23 | ок |

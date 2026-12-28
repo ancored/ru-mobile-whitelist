@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T23:51:40Z",
+ "generated_at": "2026-12-28T00:05:49Z",
  "counts": {
-  "ip": 30604,
+  "ip": 30610,
   "sni": 1679
  },
  "sources": [
@@ -32,8 +32,8 @@
    "stale": false,
    "error": null,
    "rejected": 2,
-   "count": 1074,
-   "updated_at": "2026-12-26T15:20:54Z"
+   "count": 1109,
+   "updated_at": "2026-12-27T11:10:09Z"
   },
   {
    "name": "roscomvpn",

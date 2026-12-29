@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T00:05:49Z",
+ "generated_at": "2026-12-29T03:06:23Z",
  "counts": {
-  "ip": 30610,
+  "ip": 30612,
   "sni": 1679
  },
  "sources": [
@@ -31,9 +31,9 @@
    "url": "https://raw.githubusercontent.com/d010b/custom_geoip/HEAD/whitelist_url.txt",
    "stale": false,
    "error": null,
-   "rejected": 2,
-   "count": 1109,
-   "updated_at": "2026-12-27T11:10:09Z"
+   "rejected": 0,
+   "count": 1120,
+   "updated_at": "2026-12-28T06:34:38Z"
   },
   {
    "name": "roscomvpn",
@@ -72,8 +72,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 534,
-   "updated_at": "2026-12-26T17:50:19Z"
+   "count": 529,
+   "updated_at": "2026-12-28T08:00:19Z"
   },
   {
    "name": "overskye-v6",
@@ -82,8 +82,8 @@
    "stale": false,
    "error": null,
    "rejected": 0,
-   "count": 243,
-   "updated_at": "2026-12-23T13:00:17Z"
+   "count": 238,
+   "updated_at": "2026-12-28T08:00:19Z"
   },
   {
    "name": "d010b-no-more",

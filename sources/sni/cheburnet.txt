@@ -1179,6 +1179,7 @@ trueconf.ru
 tsaritsyn.ru
 tsbnk.ru
 tsk.ru
+tt.ru
 tu-tu.ru
 tula.ru
 tularegion.ru
@@ -1304,6 +1305,7 @@ vlc.ru
 vlg.ru
 vmailru.net
 vmeste-rf.tv
+vneshtbank.ru
 volgadmin.ru
 volganet.net
 volgoduma.ru
